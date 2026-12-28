@@ -1,0 +1,5 @@
+# Never publish licensed ROMs, snapshots or audio evidence
+*.c64rom
+*.c64snap
+*.wav
+sandbox/c64
