@@ -1,0 +1,1 @@
+note: snapshot RAM appears rotated by 4 bytes (KERNAL vectors match at that offset); compensating (use --no-ram-fix to disable)
