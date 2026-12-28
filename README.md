@@ -59,7 +59,8 @@ Running the game requires your own legal copies: this package contains no ROM an
 
 ## Read the evidence
 
-- [Caso di studio completo (italiano)](CASO-STUDIO.md) — the full story, roles, limits and credits.
+- [Full case study (English)](CASE-STUDY-EN.md) — the full story, roles, limits and credits.
+- [Caso di studio completo (italiano)](CASO-STUDIO.md) — versione italiana completa.
 - [Sezione dell'auditor scettico](sezione-auditor-c64.md) — what was verified, what remains attested, and why the case holds anyway.
 - [Telemetria](telemetria-caso-studio-c64.md) — times, frames, cycles, hashes and observability limits, for domain specialists.
 - [Pacchetto audit](AUDIT-PACCHETTO.md) — protocol summary and the verbatim prompt actually sent.
