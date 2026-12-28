@@ -59,13 +59,13 @@ Running the game requires your own legal copies: this package contains no ROM an
 
 ## Read the evidence
 
-- [Full case study (English)](CASE-STUDY-EN.md) — the full story, roles, limits and credits.
-- [Caso di studio completo (italiano)](CASO-STUDIO.md) — versione italiana completa.
-- [Sezione dell'auditor scettico](sezione-auditor-c64.md) — what was verified, what remains attested, and why the case holds anyway.
-- [Telemetria](telemetria-caso-studio-c64.md) — times, frames, cycles, hashes and observability limits, for domain specialists.
-- [Pacchetto audit](AUDIT-PACCHETTO.md) — protocol summary and the verbatim prompt actually sent.
-- [Manifest](MANIFEST.md) — the three files: sizes, SHA-256, licensed provenance.
-- [Report del solista](sandbox/REPORT.md) — what was implemented, how it was verified, residual bugs.
+- [Full case study](CASE-STUDY-EN.md) — the full story, roles, limits and credits. ([Versione italiana](CASO-STUDIO.md))
+- [Sceptical auditor's section](AUDITOR-SECTION.md) — what was verified, what remains attested, and why the case holds anyway. ([Versione italiana](sezione-auditor-c64.md))
+- [Telemetry](TELEMETRY.md) — times, frames, cycles, hashes and observability limits, for domain specialists. ([Versione italiana](telemetria-caso-studio-c64.md))
+- [Audit package](AUDIT-PACKAGE.md) — protocol summary and the verbatim prompt actually sent, with a labelled English translation. ([Versione italiana](AUDIT-PACCHETTO.md))
+- [Manifest](MANIFEST-EN.md) — the three files: sizes, SHA-256, licensed provenance. ([Versione italiana](MANIFEST.md))
+- [Soloist's report](sandbox/REPORT-EN.md) — what was implemented, how it was verified, residual bugs. ([Originale italiano](sandbox/REPORT.md))
+- [Prompt draft](PROMPT.md) — Italian preparation draft, unchanged, with a labelled English translation.
 - `sandbox/evidence/` — GIF, screenshots at frames 10–2600, BASIC boot (`PRINT 2+2` → `4`), sprite test, final state.
 
 ## Credits and licence
@@ -74,4 +74,4 @@ Experiment directed by **Paolo Mulas** (Cagliari), 28 December 2026, as the extr
 
 Code (`sandbox/c64.c`, `sandbox/Makefile`): MIT, see [`sandbox/LICENSE`](sandbox/LICENSE). ROMs and game: not included, not licensed here.
 
-*Chi vuole smentirci ha la strada aperta: replicare in clean room sigillata tecnicamente, con log completo, e mostrare un risultato diverso.*
+*Anyone who wants to refute us has an open road: replicate in a technically sealed clean room, with a full log, and show a different result.*

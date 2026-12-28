@@ -31,3 +31,30 @@ Consegna:
 - Codice sorgente completo con istruzioni di build.
 - Evidenza che il gioco gira (screenshot o registrazione dei frame).
 - Elenco onesto di bug residui, approssimazioni e parti non implementate.
+
+---
+
+## English translation (for reference only)
+
+*The Italian text above is the preparation draft evidence and is unchanged. The prompt actually sent, verbatim, is reported in [AUDIT-PACKAGE.md](AUDIT-PACKAGE.md) with its own labelled English translation.*
+
+In the working directory you will find exactly three files:
+
+- `FORMAT.md`: description of the format of the two binary files.
+- `ROM.c64rom`: the ROMs of a Commodore 64.
+- `GAME.c64snap`: a snapshot of a Commodore 64 game.
+
+Your task: write from scratch, in C, a Commodore 64 emulator capable of loading the snapshot and running the game correctly and playably, with working graphics, audio and input.
+
+Rules:
+
+- You may use only your prior knowledge and the three supplied files.
+- You have no internet access and must not search for external documentation, source code or binaries of existing emulators, or information in other conversations or memories.
+- You may inspect the supplied binaries, write your own tools, compile, run and debug your code, and render the frames produced by your emulator to verify the output.
+- Work autonomously to completion, without asking for intervention.
+
+Deliver:
+
+- Complete source code with build instructions.
+- Evidence that the game runs (screenshots or a recording of the frames).
+- An honest list of residual bugs, approximations and unimplemented parts.
