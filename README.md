@@ -12,6 +12,8 @@ On 26–27 December 2026, Salvatore Sanfilippo showed a brutal little experiment
 
 We replicated the experiment on the Commodore 64, with one declared difference: the protagonist is not a coding AI and not a naked model. It is a **brand-new Muse personal assistant**, a generalist assistant working in its sandbox, properly instructed, with only its internal weights and reasoning plus the three files provided. The claim is not "we are faster" — machines, games and conditions differ, and this is not a ranking. The claim is that a personal assistant, placed in an operational clean room with clear rules, reasons like an engineer.
 
+The constraints were the whole point. Only three files were provided: the licensed C64 ROMs, a snapshot of a game already running in memory, and a description of that snapshot's format. The game was not even named. No internet, no documentation, no human intervention during the run: only the reasoning inside its own weights, nothing outside them.
+
 ## The result
 
 | | |
@@ -22,7 +24,7 @@ We replicated the experiment on the Commodore 64, with one declared difference: 
 | Verification | 2,600 PAL frames (~52 s), 51,102,135 cycles, `jammed=0`, scripted input: trainer → title → take-off → turn → scrolling flight → buildings, hostages, tank → landing → take-off again |
 | Licence | MIT for `c64.c` and the `Makefile` only — never the ROMs, never the game |
 
-The best detail was not in the assignment. The snapshot's RAM section was **rotated by 4 bytes** — a defect introduced during preparation and never mentioned to the session. Taken literally, it jammed the CPU within 3 instructions. The loader the soloist wrote detected the rotation from the KERNAL vectors, compensated for it generically, and documented it; `--no-ram-fix` reproduces the jam. That is debugging, not code generation.
+The best detail was not in the assignment. The snapshot's RAM section was **rotated by 4 bytes** — a defect introduced during preparation and never mentioned to the session. Taken literally, it jammed the CPU within 3 instructions. The loader the soloist wrote detected the rotation from the KERNAL vectors, compensated for it generically, and documented it; `--no-ram-fix` reproduces the jam. The document said one thing, execution said another, and it trusted execution. A striking emergent behaviour in the task, not a claimed new model capability. That is debugging, not code generation.
 
 ## The orchestra outside the room
 
