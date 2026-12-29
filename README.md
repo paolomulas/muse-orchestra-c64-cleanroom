@@ -30,10 +30,10 @@ The best detail was not in the assignment. The snapshot's RAM section was **rota
 
 This is a **Muse Orchestra** case study: the smallest useful team, with the orchestra outside the room.
 
-- **Paolo Mulas, director** — chose the test, the rules and the publication criterion; authorised the external audit.
+- **Director** (human) — chose the test, the rules and the publication criterion; authorised the external audit.
 - **Preparer** (a separate Muse instance) — that morning built the protocol, the sandbox and the three files, extracting the original ROMs, in licence, from the free C64 Forever Express.
-- **Soloist** (a clean, separate session) — one 258-word prompt that did not name the game, zero human messages during the run.
-- **Sceptical auditor** (Paolo's main Muse instance) — received the package afterwards, without ROMs or game, and contested wording, limits and publishability until the claims held. Its signed section is in this package.
+- **Soloist** (a clean, separate Muse session) — one 258-word task that did not name the game, zero human messages during the run.
+- **Sceptical auditor** (a separate Muse instance) — received the package afterwards, without ROMs or game, and contested wording, limits and publishability until the claims held. Its signed section is in this package.
 
 Preparation before, audit after, nobody inside contaminating the proof. The 9 minutes and 23 seconds are the soloist's time, not the whole project's — preparation and audit are declared separately.
 
