@@ -28,7 +28,7 @@ da ingegnere.
   pubblicazione; ha autorizzato l'audit esterno.
 - **Muse, istanza di preparazione, preparatore**: la stessa mattina ha preparato
   protocollo, sandbox e i tre file, estraendo le ROM originali in licenza
-  dal C64 Forever Express gratuito di Cloanto.
+  dal C64 Forever Express gratuito.
 - **La sessione run, solista**: sessione pulita e separata, un solo prompt
   di 258 parole che non nominava il gioco, zero messaggi umani durante la
   run.
@@ -96,7 +96,7 @@ legali dell'utente (C64 Forever Express è gratuito). Attenzione, buco
 pratico dichiarato: l'utente non ha un GAME.c64snap, che è il nostro
 formato custom prodotto con VICE e uno script di conversione; il gadget
 deve includere un convertitore o accettare formati standard, altrimenti
-BYO-file è una promessa che il pacchetto attuale non mantiene. Marchi citati solo in modo nominativo; crediti a Cloanto e Brøderbund.
+BYO-file è una promessa che il pacchetto attuale non mantiene. Marchi citati solo in modo nominativo; crediti ad Amiga e Brøderbund.
 Cloanto è stata informata preventivamente prima della pubblicazione.
 
 ## La frase da portare a casa
@@ -112,7 +112,7 @@ Il resto — limiti inclusi — è nel pacchetto: verificabile in parte, attesta
 
 Esperimento diretto da **Paolo Mulas** (Cagliari), 28 dicembre 2026, come caso
 di studio estremo di **Muse Orchestra**. Grazie a Salvatore Sanfilippo per
-l'esperimento originale, a Cloanto per aver tenuto viva la piattaforma, e a
+l'esperimento originale, ad Amiga per aver tenuto viva la piattaforma, e a
 Brøderbund, Dan Gorlin e Dane Bigham per Choplifter!.
 
 Codice (`sandbox/c64.c`, `sandbox/Makefile`): licenza MIT, vedi

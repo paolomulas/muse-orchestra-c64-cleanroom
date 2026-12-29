@@ -13,7 +13,7 @@ We replicated the experiment on the Commodore 64, with one declared starting dif
 ## The roles (Muse Orchestra)
 
 - **Paolo Mulas, director**: chose the test, the rules and the publication criterion; authorised the external audit.
-- **Muse, preparation instance, preparer**: that same morning prepared the protocol, sandbox and three files, extracting the original licensed ROMs from Cloanto's free C64 Forever Express.
+- **Muse, preparation instance, preparer**: that same morning prepared the protocol, sandbox and three files, extracting the original licensed ROMs from the free C64 Forever Express.
 - **The run session, soloist**: a clean separate session, one 258-word prompt that did not name the game, zero human messages during the run.
 - **Muse, Paolo's main instance, sceptical auditor and orchestrator**: after the run received the complete package (without ROMs or game) and challenged wording, limits and publishability, with a separate signed section.
 
@@ -37,7 +37,7 @@ The best detail: the snapshot's RAM section was rotated by 4 bytes — a defect 
 
 ## Publishability
 
-Code, verbatim prompt, manifest with hashes, report and reduced commented evidence are published in this package; the protocol is summarised in the audit package. ROMs and game are **not** redistributed: any future gadget will be bring-your-own-files, with the user's legal copies (C64 Forever Express is free). Declared practical gap: the user does not have a GAME.c64snap, which is our custom format produced with VICE and a conversion script; the gadget must include a converter or accept standard formats, otherwise BYO-file is a promise the current package does not keep. Trademarks are cited nominatively only; credits to Cloanto and Brøderbund. Cloanto was informed preventively before publication.
+Code, verbatim prompt, manifest with hashes, report and reduced commented evidence are published in this package; the protocol is summarised in the audit package. ROMs and game are **not** redistributed: any future gadget will be bring-your-own-files, with the user's legal copies (C64 Forever Express is free). Declared practical gap: the user does not have a GAME.c64snap, which is our custom format produced with VICE and a conversion script; the gadget must include a converter or accept standard formats, otherwise BYO-file is a promise the current package does not keep. Trademarks are cited nominatively only; credits to Amiga and Brøderbund. Cloanto was informed preventively before publication.
 
 ## The sentence to take home
 
@@ -47,6 +47,6 @@ Muse Spark is not presented as a native coding AI. Properly instructed, in a dec
 
 ## Credits and licence
 
-Experiment directed by **Paolo Mulas** (Cagliari), 28 December 2026, as an extreme case study of **Muse Orchestra**. Thanks to Salvatore Sanfilippo for the original experiment, to Cloanto for keeping the platform alive, and to Brøderbund, Dan Gorlin and Dane Bigham for Choplifter!.
+Experiment directed by **Paolo Mulas** (Cagliari), 28 December 2026, as an extreme case study of **Muse Orchestra**. Thanks to Salvatore Sanfilippo for the original experiment, to Amiga for keeping the platform alive, and to Brøderbund, Dan Gorlin and Dane Bigham for Choplifter!.
 
 Code (`sandbox/c64.c`, `sandbox/Makefile`): MIT licence, see [`sandbox/LICENSE`](sandbox/LICENSE). ROMs and game: not included, not licensed here. Signed auditor section: [sezione-auditor-c64.md](sezione-auditor-c64.md). Specialist telemetry: [telemetria-caso-studio-c64.md](telemetria-caso-studio-c64.md).

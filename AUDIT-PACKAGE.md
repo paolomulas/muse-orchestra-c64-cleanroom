@@ -46,7 +46,7 @@ Session: separate side chat "Clean room C64 — run". No subsequent human messag
 Muse Spark (personal assistant, not presented as a coding AI), a fresh side-chat session separate from the preparation; shell, gcc/clang compilers, standard libraries. Network forbidden by the prompt, not technically disabled: a limit to declare (declared clean room, not technically sealed: network forbidden by the prompt, not disabled; full tool-call log not exported; separate session but not empty-context).
 
 ## 4. The three files
-See MANIFEST.md: sizes, SHA-256, licensed provenance from free C64 Forever Express (Cloanto), Choplifter snapshot created during preparation with an existing emulator as a black box. FORMAT.md included; ROMs and snapshot excluded from the package, hashes only.
+See MANIFEST.md: sizes, SHA-256, licensed provenance from free C64 Forever Express, Choplifter snapshot created during preparation with an existing emulator as a black box. FORMAT.md included; ROMs and snapshot excluded from the package, hashes only.
 
 ## 5. Run sequence
 Start 12:44:29 CET, final reply 12:53:52 CET (9m23s). Zero intermediate human messages. Generated tokens: not exposed by the platform (declared limit). Retries/interventions: none recorded in the run chat.
@@ -67,7 +67,7 @@ Mistral 5 Flash: Jetpac/Spectrum 47 min, ~55k tokens. DeepSeek 4.1 Flash: ~3.5 h
 See REPORT.md "Bug residui" ("Residual bugs"): instruction-level timing, approximated SID/CIA, absent peripherals, X11 not visually tested. n=1, preparation and audit excluded from the 9 minutes, snapshot bypasses boot/loading, operational clean room, not cognitive.
 
 ## 11. Licences and publishability
-No ROMs/game in the gadget or the publication; free code, users bring legal copies (free C64 Forever); Cloanto/Brøderbund credits, Cloanto informed preventively before publication; reduced and commented screenshots/GIF, audio excluded, trademarks cited nominatively.
+No ROMs/game in the gadget or the publication; free code, users bring legal copies (free C64 Forever); Amiga/Brøderbund credits, Cloanto informed preventively before publication; reduced and commented screenshots/GIF, audio excluded, trademarks cited nominatively.
 
 ## 12. Included artefacts
 PROMPT.md, MANIFEST.md, AUDIT-PACCHETTO.md, sandbox/FORMAT.md, sandbox/c64.c, sandbox/Makefile, sandbox/REPORT.md, sandbox/evidence/* (screenshots, GIF, contact sheet, final_state.txt, final_stderr.txt; WAV excluded). Full run log not included: the verbatim prompt and the send and final-reply timestamps are reported above; the final reply text and internal tool calls are not exported in this package.

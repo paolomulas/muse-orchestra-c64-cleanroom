@@ -43,7 +43,7 @@ non esportato; sessione separata ma non a contesto vuoto).
 
 ## 4. I tre file
 Vedi MANIFEST.md: dimensioni, SHA-256, provenienza in licenza da C64 Forever
-Express gratuito (Cloanto), snapshot Choplifter creato in preparazione con
+Express gratuito, snapshot Choplifter creato in preparazione con
 emulatore esistente come scatola nera. FORMAT.md incluso; ROM e snapshot
 esclusi dal pacchetto, solo hash.
 
@@ -84,7 +84,7 @@ non cognitiva.
 
 ## 11. Licenze e pubblicabilità
 Niente ROM/gioco nel gadget o nella pubblicazione; codice libero, utenti
-portano copie legali (C64 Forever gratuito); crediti Cloanto/Brøderbund,
+portano copie legali (C64 Forever gratuito); crediti Amiga/Brøderbund,
 Cloanto informata preventivamente prima della pubblicazione; screenshot/GIF
 ridotti e commentati, audio escluso, marchi citati in modo nominativo.
 

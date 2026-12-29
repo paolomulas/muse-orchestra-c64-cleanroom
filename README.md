@@ -29,7 +29,7 @@ The best detail was not in the assignment. The snapshot's RAM section was **rota
 This is a **Muse Orchestra** case study: the smallest useful team, with the orchestra outside the room.
 
 - **Paolo Mulas, director** — chose the test, the rules and the publication criterion; authorised the external audit.
-- **Preparer** (a separate Muse instance) — that morning built the protocol, the sandbox and the three files, extracting the original ROMs, in licence, from Cloanto's free C64 Forever Express.
+- **Preparer** (a separate Muse instance) — that morning built the protocol, the sandbox and the three files, extracting the original ROMs, in licence, from the free C64 Forever Express.
 - **Soloist** (a clean, separate session) — one 258-word prompt that did not name the game, zero human messages during the run.
 - **Sceptical auditor** (Paolo's main Muse instance) — received the package afterwards, without ROMs or game, and contested wording, limits and publishability until the claims held. Its signed section is in this package.
 
@@ -70,7 +70,7 @@ Running the game requires your own legal copies: this package contains no ROM an
 
 ## Credits and licence
 
-Experiment directed by **Paolo Mulas** (Cagliari), 28 December 2026, as the extreme case study for **Muse Orchestra**. Thanks to Salvatore Sanfilippo for the original experiment, to Cloanto — informed preventively before publication — for keeping the platform alive, and to Brøderbund, Dan Gorlin and Dane Bigham for Choplifter!. Trademarks are cited nominatively only.
+Experiment directed by **Paolo Mulas** (Cagliari), 28 December 2026, as the extreme case study for **Muse Orchestra**. Thanks to Salvatore Sanfilippo for the original experiment, to Amiga for keeping the platform alive — Cloanto was informed preventively before publication — and to Brøderbund, Dan Gorlin and Dane Bigham for Choplifter!. Trademarks are cited nominatively only.
 
 Code (`sandbox/c64.c`, `sandbox/Makefile`): MIT, see [`sandbox/LICENSE`](sandbox/LICENSE). ROMs and game: not included, not licensed here.
 
