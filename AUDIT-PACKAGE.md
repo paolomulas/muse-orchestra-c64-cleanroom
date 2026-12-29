@@ -43,7 +43,7 @@ Session: separate side chat "Clean room C64 — run". No subsequent human messag
 > When you have finished, reply in chat with a brief summary of the result.
 
 ## 3. Environment and tools
-Muse Spark (personal assistant, not presented as a coding AI), a fresh side-chat session separate from the preparation; shell, gcc/clang compilers, standard libraries. Network forbidden by the prompt, not technically disabled: a limit to declare (declared clean room, not technically sealed: network forbidden by the prompt, not disabled; full tool-call log not exported; separate session but not empty-context).
+Brand-new Muse personal assistant (generalist assistant in its sandbox, not a coding AI and not a naked model), a fresh side-chat session separate from the preparation; shell, gcc/clang compilers, standard libraries. Network forbidden by the prompt, not technically disabled: a limit to declare (declared clean room, not technically sealed: network forbidden by the prompt, not disabled; full tool-call log not exported; separate session but not empty-context).
 
 ## 4. The three files
 See MANIFEST.md: sizes, SHA-256, licensed provenance from free C64 Forever Express, Choplifter snapshot created during preparation with an existing emulator as a black box. FORMAT.md included; ROMs and snapshot excluded from the package, hashes only.

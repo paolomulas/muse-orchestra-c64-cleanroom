@@ -34,7 +34,7 @@ directory, divieto di leggere file fuori dalla sandbox e consegna REPORT.md.
 > Quando hai finito, rispondi in chat con un riepilogo breve del risultato.
 
 ## 3. Ambiente e strumenti
-Muse Spark (assistente personale, non presentato come AI da coding), sessione
+Nuovissimo Muse, assistente personale generalista nella sua sandbox (non AI da coding, non modello nudo), sessione
 side chat fresca separata dalla preparazione; shell, compilatori gcc/clang,
 librerie standard. Rete vietata dal prompt, non disabilitata tecnicamente:
 limite da dichiarare (clean room dichiarata, non sigillata tecnicamente:

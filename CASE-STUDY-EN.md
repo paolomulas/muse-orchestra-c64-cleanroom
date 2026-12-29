@@ -1,6 +1,6 @@
 # A personal assistant writes a Commodore 64 emulator in one 9-minute-23-second session
 
-*One prompt, no intervention during the run, a sceptical audit: the Muse Orchestra case. Cagliari, 28 December 2026.*
+*A single, well-defined agentic task, no intervention during the run, a sceptical audit: the Muse Orchestra case. Cagliari, 28 December 2026.*
 
 ![Choplifter running in the clean-room emulator: trainer, title, take-off, scrolling flight, landing and take-off again](sandbox/evidence/choplifter.gif)
 
@@ -8,7 +8,7 @@
 
 On 26 and 27 December 2026, Salvatore Sanfilippo showed a simple and brutal experiment: give a language model only three files — a snapshot-format description, an original ZX Spectrum ROM and a Jetpac snapshot — forbid internet and documentation, and ask it to write from scratch an emulator capable of running the game. Mistral 5 Flash succeeded in 47 minutes with about 55,000 generated tokens; DeepSeek took about three and a half hours; Qwen 4 35B failed despite human intervention.
 
-We replicated the experiment on the Commodore 64, with one declared starting difference: the model is not a coding AI. It is Muse Spark, Meta's personal assistant, properly instructed. The claim is not “we are faster”: machines, games and conditions differ, and this is not a ranking. The claim is that a personal assistant, placed in an operational clean room with clear rules, reasons like an engineer.
+We replicated the experiment on the Commodore 64, with one declared starting difference: the protagonist is not a coding AI and not a naked model. It is a brand-new Muse personal assistant, a generalist assistant working in its sandbox, properly instructed, with only its internal weights and reasoning plus the three files provided. The claim is not “we are faster”: machines, games and conditions differ, and this is not a ranking. The claim is that a personal assistant, placed in an operational clean room with clear rules, reasons like an engineer.
 
 ## The roles (Muse Orchestra)
 
@@ -41,7 +41,7 @@ Code, verbatim prompt, manifest with hashes, report and reduced commented eviden
 
 ## The sentence to take home
 
-Muse Spark is not presented as a native coding AI. Properly instructed, in a declared clean room and under sceptical audit, it wrote in 9 minutes 23 seconds a Commodore 64 emulator that runs Choplifter. The rest — limits included — is in the package: partly verifiable, partly attested, with the status of every claim declared.
+Muse, a generalist personal assistant, is not presented as a native coding AI. Properly instructed, in a declared clean room and under sceptical audit, it wrote in 9 minutes 23 seconds a Commodore 64 emulator that runs Choplifter. The rest — limits included — is in the package: partly verifiable, partly attested, with the status of every claim declared.
 
 ---
 

@@ -1,6 +1,6 @@
 # A personal assistant wrote a Commodore 64 emulator in 9 minutes and 23 seconds
 
-**One prompt. No human intervention during the run. A sceptical audit afterwards.**
+**A single, well-defined agentic task. No human intervention during the run. A sceptical audit afterwards.**
 
 ![Muse Orchestra extreme case study: a C64 emulator in 9 minutes 23 seconds](cover.png)
 
@@ -10,7 +10,7 @@
 
 On 26–27 December 2026, Salvatore Sanfilippo showed a brutal little experiment: give a language model only three files — a snapshot-format description, an original ZX Spectrum ROM and a Jetpac snapshot — forbid internet and documentation, and ask it to write an emulator from scratch that runs the game.
 
-We replicated the experiment on the Commodore 64, with one declared difference: the model is not a coding AI. It is **Muse Spark**, Meta's personal assistant, properly instructed. The claim is not "we are faster" — machines, games and conditions differ, and this is not a ranking. The claim is that a personal assistant, placed in an operational clean room with clear rules, reasons like an engineer.
+We replicated the experiment on the Commodore 64, with one declared difference: the protagonist is not a coding AI and not a naked model. It is a **brand-new Muse personal assistant**, a generalist assistant working in its sandbox, properly instructed, with only its internal weights and reasoning plus the three files provided. The claim is not "we are faster" — machines, games and conditions differ, and this is not a ranking. The claim is that a personal assistant, placed in an operational clean room with clear rules, reasons like an engineer.
 
 ## The result
 

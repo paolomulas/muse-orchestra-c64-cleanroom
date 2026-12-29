@@ -16,7 +16,7 @@ ha impiegato circa 3 ore e mezza; Qwen 4 35B ha fallito nonostante
 l'intervento umano.
 
 Abbiamo replicato l'esperimento sul Commodore 64, con una differenza di
-partenza dichiarata: il modello non è un'AI da coding. È Muse Spark,
+partenza dichiarata: il protagonista non è un'AI da coding e non è un modello nudo. È un nuovissimo Muse, assistente personale generalista nella sua sandbox,
 l'assistente personale di Meta, opportunamente istruito. La tesi non è
 "siamo più veloci": macchine, giochi e condizioni sono diversi e il
 confronto non è una classifica. La tesi è che un assistente personale,
@@ -100,7 +100,7 @@ BYO-file è una promessa che il pacchetto attuale non mantiene. Marchi citati so
 Cloanto è stata informata preventivamente prima della pubblicazione.
 
 ## La frase da portare a casa
-Muse Spark non è presentato come AI per coding nativa. Opportunamente
+Muse, assistente personale generalista, non è presentato come AI per coding nativa. Opportunamente
 istruito, in clean room dichiarata e sotto audit scettico, ha scritto in
 9 minuti e 23 secondi un emulatore Commodore 64 che fa girare Choplifter.
 Il resto — limiti inclusi — è nel pacchetto: verificabile in parte, attestato in parte, con lo statuto di ogni affermazione dichiarato.
