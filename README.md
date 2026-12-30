@@ -72,7 +72,7 @@ Running the game requires your own legal copies: this package contains no ROM an
 
 ## Credits and licence
 
-Experiment directed by **Paolo Mulas** (Cagliari), 28 December 2026, as the extreme case study for **Muse Orchestra**. Thanks to Salvatore Sanfilippo for the original experiment, to Amiga for keeping the platform alive — Cloanto was informed preventively before publication — and to Brøderbund, Dan Gorlin and Dane Bigham for Choplifter!. Trademarks are cited nominatively only.
+Extreme case study for **Muse Orchestra**, 28 December 2026. Thanks to Salvatore Sanfilippo for the original experiment, to Amiga for keeping the platform alive — Cloanto was informed preventively before publication — and to Brøderbund, Dan Gorlin and Dane Bigham for Choplifter!. Trademarks are cited nominatively only.
 
 Code (`sandbox/c64.c`, `sandbox/Makefile`): MIT, see [`sandbox/LICENSE`](sandbox/LICENSE). ROMs and game: not included, not licensed here.
 
